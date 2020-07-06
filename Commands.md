@@ -1,0 +1,3 @@
+Günün özeti
+Günaydın
+Teşekkürler
